@@ -1,0 +1,136 @@
+{
+  "Chat": {
+  "title": "Messages",
+  "breadcrumb": "Management • Messages",
+  "empty": "No messages yet"
+}
+,
+  "UserMenu": {
+  "name": "Nguyen Tan Phat",
+  "role": "Admin",
+  "profile": "Profile",
+  "changePassword": "Change password",
+  "logout": "Log out"
+}
+,
+  "Common": {
+    "appName": "Driving Center Admin",
+    "loading": "Loading...",
+    "search": "Search...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+
+  "Nav": {
+    "menu": "MENU",
+    "subtitle": "Admin dashboard",
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "chat": "Messages",
+    "students": "Students",
+    "instructors": "Instructors",
+    "courses": "Courses",
+    "account": "Account",
+    "language": "Language"
+  },
+  "Analytics": {
+    "title": "Analytics",
+    "breadcrumb": "Management • Analytics",
+    "desc": "Analytics page (you can add charts and daily/monthly reports here)."
+  },
+
+  "Topbar": {
+    "title": "Admin",
+    "center": "Driving Center",
+    "action": "Create"
+  },
+
+  "Dashboard": {
+    "title": "Dashboard",
+    "breadcrumb": "Management • Dashboard",
+    "card": {
+      "students": "Total students",
+      "instructors": "Total instructors",
+      "courses": "Total courses",
+      "revenue": "Monthly revenue"
+    },
+    "stats": {
+      "title": "Activity statistics",
+      "visits": "Visits",
+      "courseViews": "Course views",
+      "registrations": "Course registrations",
+      "filterCourse": "Filter by class",
+      "hint": "Data is shown for the selected class.",
+      "selected": "Selected"
+    }
+  },
+
+  "Students": {
+    "title": "Students",
+    "breadcrumb": "Management • Students",
+    "add": "+ Add student",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cols": {
+      "code": "Student code",
+      "name": "Name",
+      "phone": "Phone",
+      "course": "Course",
+      "status": "Status"
+    },
+    "status": {
+      "ACTIVE": "Learning",
+      "PAUSED": "Paused",
+      "DONE": "Completed"
+    }
+  },
+
+  "Instructors": {
+    "title": "Instructors",
+    "breadcrumb": "Management • Instructors",
+    "add": "+ Add instructor",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cols": {
+      "code": "Instructor code",
+      "name": "Name",
+      "phone": "Phone",
+      "specialty": "License",
+      "status": "Status"
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "OFF": "Off"
+    }
+  },
+
+  "Courses": {
+    "title": "Courses",
+    "breadcrumb": "Management • Courses",
+    "add": "+ Add course",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cols": {
+      "code": "Code",
+      "name": "Course name",
+      "duration": "Duration",
+      "fee": "Fee",
+      "status": "Status"
+    },
+    "status": {
+      "OPEN": "Open",
+      "LOCKED": "Locked"
+    }
+  },
+
+  "Table": {
+    "search": "Search...",
+    "filter": "Filter",
+    "reset": "Reset",
+    "empty": "No data",
+    "actions": "Actions",
+    "perPage": "Rows",
+    "of": "of"
+  }
+}

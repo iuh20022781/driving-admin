@@ -1,0 +1,134 @@
+{
+  "Chat": {
+  "title": "Tin nhắn",
+  "breadcrumb": "Quản lý • Tin nhắn",
+  "empty": "Chưa có tin nhắn nào"
+},
+  "UserMenu": {
+  "name": "Nguyễn Tấn Phát",
+  "role": "Admin",
+  "profile": "Thông tin cá nhân",
+  "changePassword": "Đổi mật khẩu",
+  "logout": "Đăng xuất"
+},
+  "Common": {
+    "appName": "Driving Center Admin",
+    "loading": "Đang tải...",
+    "search": "Tìm kiếm...",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "close": "Đóng"
+  },
+
+  "Nav": {
+    "menu": "MENU",
+    "subtitle": "Bảng điều khiển quản trị",
+    "dashboard": "Tổng quan",
+    "analytics": "Thống kê",
+    "chat": "Tin nhắn",
+    "students": "Học viên",
+    "instructors": "Giáo viên",
+    "courses": "Khóa học",
+    "account": "Tài khoản",
+    "language": "Ngôn ngữ"
+  },
+  "Analytics": {
+    "title": "Thống kê",
+    "breadcrumb": "Quản lý • Thống kê",
+    "desc": "Trang thống kê tổng hợp (bạn có thể thêm biểu đồ, báo cáo theo ngày/tháng)."
+  },
+
+  "Topbar": {
+    "title": "Admin",
+    "center": "Trung tâm dạy lái xe",
+    "action": "Thêm mới"
+  },
+
+  "Dashboard": {
+    "title": "Tổng quan",
+    "breadcrumb": "Quản lý • Tổng quan",
+    "card": {
+      "students": "Tổng học viên",
+      "instructors": "Tổng giáo viên",
+      "courses": "Tổng khóa học",
+      "revenue": "Doanh thu tháng"
+    },
+    "stats": {
+      "title": "Thống kê hoạt động",
+      "visits": "Lượt truy cập",
+      "courseViews": "Lượt xem khóa học",
+      "registrations": "Đăng ký khóa học",
+      "filterCourse": "Xem theo hạng",
+      "hint": "Số liệu đang hiển thị theo hạng đã chọn.",
+      "selected": "Đang chọn"
+    }
+  },
+
+  "Students": {
+    "title": "Danh sách học viên",
+    "breadcrumb": "Quản lý • Học viên",
+    "add": "+ Thêm học viên",
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "cols": {
+      "code": "Mã học viên",
+      "name": "Tên học viên",
+      "phone": "Số điện thoại",
+      "course": "Khóa học",
+      "status": "Trạng thái"
+    },
+    "status": {
+      "ACTIVE": "Đang học",
+      "PAUSED": "Tạm dừng",
+      "DONE": "Hoàn thành"
+    }
+  },
+
+  "Instructors": {
+    "title": "Danh sách giáo viên",
+    "breadcrumb": "Quản lý • Giáo viên",
+    "add": "+ Thêm giáo viên",
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "cols": {
+      "code": "Mã giáo viên",
+      "name": "Tên giáo viên",
+      "phone": "Số điện thoại",
+      "specialty": "Hạng dạy",
+      "status": "Trạng thái"
+    },
+    "status": {
+      "ACTIVE": "Đang dạy",
+      "OFF": "Tạm nghỉ"
+    }
+  },
+
+  "Courses": {
+    "title": "Danh sách khóa học",
+    "breadcrumb": "Quản lý • Khóa học",
+    "add": "+ Thêm khóa học",
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "cols": {
+      "code": "Mã",
+      "name": "Tên khóa học",
+      "duration": "Thời lượng",
+      "fee": "Học phí",
+      "status": "Trạng thái"
+    },
+    "status": {
+      "OPEN": "Mở",
+      "LOCKED": "Tạm khóa"
+    }
+  },
+
+  "Table": {
+    "search": "Tìm kiếm...",
+    "filter": "Bộ lọc",
+    "reset": "Reset",
+    "empty": "Không có dữ liệu",
+    "actions": "Thao tác",
+    "perPage": "Số dòng",
+    "of": "của"
+  }
+}
